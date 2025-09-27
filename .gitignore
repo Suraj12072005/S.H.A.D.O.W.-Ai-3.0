@@ -1,7 +1,29 @@
+# Python cache files
 __pycache__/
-.venv/
-.env
 *.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.shadow-env/
+
+# IDE files
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / API keys
+.env
+
+# Logs
 *.log
-Data/
-Frontend/Files/
+
+# PythonAnywhere temporary files
+*.py~ 

@@ -1,0 +1,29 @@
+Here are some common HTML characters:
+
+1. **Non-Breaking Space (NBSP)**: `&nbsp;` 
+2. **Copyright Symbol**: `&copy;` 
+3. **Registered Trademark Symbol**: `&reg;` 
+4. **Trademark Symbol**: `&trade;` 
+5. **Euro Symbol**: `&euro;` 
+6. **Pound Symbol**: `&pound;` 
+7. **Yen Symbol**: `&yen;` 
+8. **Cent Symbol**: `&cent;` 
+9. **Dollar Symbol**: `&dollar;` 
+10. **Less-Than Symbol**: `&lt;` 
+11. **Greater-Than Symbol**: `&gt;` 
+12. **Ampersand Symbol**: `&amp;` 
+13. **Single Quote Symbol**: `&apos;` 
+14. **Double Quote Symbol**: `&quot;` 
+
+These HTML characters are used to display special characters on a web page that cannot be represented using standard keyboard characters.
+
+Here is an example of how to use these characters in an HTML document:
+```html
+<p>This is a &copy; symbol, and this is a &reg; symbol.</p>
+<p>The price is $10 &cent; or &euro;5.</p>
+```
+This code will display the following output:
+"This is a symbol, and this is a symbol.
+The price is $10 or 5."
+
+Note: You can use these characters in your HTML code to display special characters on your web page.

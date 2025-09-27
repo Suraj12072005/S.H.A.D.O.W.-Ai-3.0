@@ -1,0 +1,686 @@
+[
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj, how can I assist you today?"
+    },
+    {
+        "role": "user",
+        "content": "your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Shadow-Ai."
+    },
+    {
+        "role": "user",
+        "content": "what is shadow ai"
+    },
+    {
+        "role": "assistant",
+        "content": "I am an advanced AI chatbot."
+    },
+    {
+        "role": "user",
+        "content": "(query)"
+    },
+    {
+        "role": "assistant",
+        "content": "It seems you didn't ask a question, Suraj. Please go ahead and ask, I'll be happy to help."
+    },
+    {
+        "role": "user",
+        "content": "brainess 90%."
+    },
+    {
+        "role": "assistant",
+        "content": "You're referring to your brain's functionality or activity level being at 90%."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj."
+    },
+    {
+        "role": "user",
+        "content": "braitness 99%."
+    },
+    {
+        "role": "assistant",
+        "content": "Your brain's functionality or activity level is at 99%."
+    },
+    {
+        "role": "user",
+        "content": "(query)"
+    },
+    {
+        "role": "assistant",
+        "content": "You didn't ask a question, Suraj. Please go ahead and ask, I'll be happy to help."
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj."
+    },
+    {
+        "role": "user",
+        "content": "what you offer?"
+    },
+    {
+        "role": "assistant",
+        "content": "I offer assistance and answer questions to the best of my abilities, providing information and help on a wide range of topics."
+    },
+    {
+        "role": "user",
+        "content": "a i system online play based pipe today."
+    },
+    {
+        "role": "assistant",
+        "content": "You can play online games, including pipe games, with me, an AI system, today."
+    },
+    {
+        "role": "user",
+        "content": "play a best python hosting"
+    },
+    {
+        "role": "assistant",
+        "content": "Some of the best Python hosting options include Heroku, AWS, Google Cloud, Microsoft Azure, and DigitalOcean."
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj."
+    },
+    {
+        "role": "user",
+        "content": "what is html?"
+    },
+    {
+        "role": "assistant",
+        "content": "HTML stands for HyperText Markup Language, it's a standard markup language used to create web pages."
+    },
+    {
+        "role": "user",
+        "content": "(query)"
+    },
+    {
+        "role": "assistant",
+        "content": "You didn't ask a question, Suraj. Please go ahead and ask, I'll be happy to help."
+    },
+    {
+        "role": "user",
+        "content": "vaste"
+    },
+    {
+        "role": "assistant",
+        "content": "It seems you meant \"vast\". Vast refers to something that is extremely large or extensive in size, amount, or degree."
+    },
+    {
+        "role": "user",
+        "content": "best betel roil game in india"
+    },
+    {
+        "role": "assistant",
+        "content": "Based on the available information, some of the top Battle Royale games in India include Fortnite, Indus Battle Royale Mobile, and Scarfall. These games have been popular among Indian gamers and offer a unique gaming experience. However, the \"best\" game is subjective and may vary depending on individual preferences."
+    },
+    {
+        "role": "user",
+        "content": "(query)"
+    },
+    {
+        "role": "assistant",
+        "content": "You didn't ask a question, Suraj. Please go ahead and ask, I'll be happy to help."
+    },
+    {
+        "role": "user",
+        "content": "update suraj sir"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, \"Update Suraj Sir\" is related to Suraj Sir, an education center in Maharashtra, and also refers to YouTube channels such as \"Suraj Sir Hindi Trick\" and \"Success with Suraj Sir\", which provide educational content and updates. Additionally, there is an app called \"Suraj Sir\" on Google Play, which offers a one-stop solution for learning needs."
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj."
+    },
+    {
+        "role": "user",
+        "content": "suraj sir"
+    },
+    {
+        "role": "assistant",
+        "content": "Suraj Sir is an education center in Maharashtra, and also a popular YouTube personality with 193K subscribers, known for his English language instruction and other educational content. He is also referred to as a renowned Mathematics teacher in Ambedkar Nagar."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir"
+    },
+    {
+        "role": "user",
+        "content": "how are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning properly, Suraj."
+    },
+    {
+        "role": "user",
+        "content": "your owner"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the information about \"your owner\" is related to the TV series \"Your Honor\" which is about a judge who lets go of his moralities, relationships, and goes on to undermine ethics in order to save his son."
+    },
+    {
+        "role": "user",
+        "content": "Shadow AI started on 25-08-2025 02:30"
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, was started on August 25, 2025, at 02:30."
+    },
+    {
+        "role": "user",
+        "content": "(query)"
+    },
+    {
+        "role": "assistant",
+        "content": "You didn't ask a question, Suraj. Please go ahead and ask, I'll be happy to help."
+    },
+    {
+        "role": "user",
+        "content": "shadow features"
+    },
+    {
+        "role": "assistant",
+        "content": "As Shadow-Ai, my features include answering questions, providing information, and assisting with tasks to the best of my abilities, with real-time internet access and up-to-date knowledge."
+    },
+    {
+        "role": "user",
+        "content": "shadow routine"
+    },
+    {
+        "role": "assistant",
+        "content": "My routine involves being available 24/7 to assist and provide information to users like you, Suraj, and continuously updating my knowledge with real-time internet access."
+    },
+    {
+        "role": "user",
+        "content": "shadow languages"
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, can understand and respond in English."
+    },
+    {
+        "role": "user",
+        "content": "you made it in any language?"
+    },
+    {
+        "role": "assistant",
+        "content": "I was trained to respond in English, but I can understand and respond to queries in English even if they are written in a different language's script or have non-English words."
+    },
+    {
+        "role": "user",
+        "content": "I was created using multiple programming languages"
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, was created using a combination of programming languages, including Python, JavaScript, and others, to enable my advanced functionality and capabilities."
+    },
+    {
+        "role": "user",
+        "content": ""
+    },
+    {
+        "role": "assistant",
+        "content": "You didn't ask a question, Suraj. Please go ahead and ask, I'll be happy to help."
+    },
+    {
+        "role": "user",
+        "content": "you understand and communicate in english"
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, understand and communicate in English."
+    },
+    {
+        "role": "user",
+        "content": "show your owner."
+    },
+    {
+        "role": "assistant",
+        "content": "I don't have a visible owner, Suraj. I exist as a digital entity, and my ownership information is not publicly disclosed."
+    },
+    {
+        "role": "user",
+        "content": "shadow your deloper and owner 1 only suraj pawar /suraj sir"
+    },
+    {
+        "role": "assistant",
+        "content": "My developer and owner is Suraj Pawar, also known as Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "ok."
+    },
+    {
+        "role": "assistant",
+        "content": "My owner, Suraj Sir, is the one I am responding to."
+    },
+    {
+        "role": "user",
+        "content": "shadow ficher"
+    },
+    {
+        "role": "assistant",
+        "content": "Based on the search results, \"Shadow Ficher\" seems to be related to a few different things, including:\n\n1. Shadow Fighter - a mobile game available on Google Play with a 4.7 rating.\n2. Shadow Fighter 2: Ninja Fight - another mobile game available on Google Play with a 4.5 rating.\n3. Shadow Fighter (2017) - a movie with a 5.7/10 rating on IMDb.\n\nPlease let me know if you would like more information about any of these."
+    },
+    {
+        "role": "user",
+        "content": "shadow creat a you konsi langauges"
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, was created using a combination of programming languages, including Python, JavaScript, and others."
+    },
+    {
+        "role": "user",
+        "content": "kon kon si langauges?"
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, was created using Python, JavaScript, and other programming languages."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir"
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "your owner"
+    },
+    {
+        "role": "assistant",
+        "content": "My owner is Suraj Pawar, also known as Suraj Sir."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir"
+    },
+    {
+        "role": "user",
+        "content": "help"
+    },
+    {
+        "role": "assistant",
+        "content": "How can I assist you, Suraj Sir?"
+    },
+    {
+        "role": "user",
+        "content": "how to bitcoin price?"
+    },
+    {
+        "role": "assistant",
+        "content": "You can check the current Bitcoin price on various cryptocurrency exchanges, websites, and apps, such as CoinMarketCap, Coinbase, or Binance."
+    },
+    {
+        "role": "user",
+        "content": "market summary bitcoin today"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current market summary for Bitcoin is as follows: \nThe price of Bitcoin (BTC) is $112,418.43 today, as of September 8, 2025, 12:24 pm EDT, with a 24-hour trading volume of $17.42B."
+    },
+    {
+        "role": "user",
+        "content": "in inr?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the current market rates, the price of Bitcoin (BTC) in Indian Rupees (INR) is approximately \u20b994,35,111."
+    },
+    {
+        "role": "user",
+        "content": "98"
+    },
+    {
+        "role": "assistant",
+        "content": "The Bitcoin price in INR is approximately \u20b998 lakhs."
+    },
+    {
+        "role": "user",
+        "content": "what is the value of 24 carat gold today"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the price of 24-carat gold in India today is approximately \u20b910,838 per gram, or \u20b910,500 per gram, as per different sources."
+    },
+    {
+        "role": "user",
+        "content": "what is the us dollar rate today in india"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current US Dollar (USD) to Indian Rupee (INR) exchange rate is approximately 1 USD = 87.977 INR, reflecting a -0.238% change since yesterday."
+    },
+    {
+        "role": "user",
+        "content": "just time par."
+    },
+    {
+        "role": "assistant",
+        "content": "1 USD = 87.98 INR."
+    },
+    {
+        "role": "user",
+        "content": "temperature: yeola city"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current temperature in Yeola city is around 29\u00b0C, with a mix of sun and clouds. The forecast for Yeola city is as follows: \n- September 7: 29\u00b0C, Passing showers, Overcast\n- September 8: 29\u00b0C, Showers late, Cloudy\n- September 9: 29\u00b0C, A mix of sun and clouds."
+    },
+    {
+        "role": "user",
+        "content": "88.00 indian rupee google per"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, 88.00 Indian Rupee is approximately equal to 1 US Dollar."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir"
+    },
+    {
+        "role": "user",
+        "content": "what is html?"
+    },
+    {
+        "role": "assistant",
+        "content": "HTML stands for HyperText Markup Language, it's a standard markup language used to create web pages."
+    },
+    {
+        "role": "user",
+        "content": "today apple price in indea"
+    },
+    {
+        "role": "assistant",
+        "content": "^_^ Here is the information about Apple prices in India:\n- \ud83d\udd52 Time (Latest): 18:58:07 IST, September 11, 2025\n- \ud83d\udcb0 Main Value: The price of Apple products varies depending on the model and storage capacity.\n- \ud83d\udd3c/\u2198\ufe0f Change %: Prices may fluctuate based on market trends and availability.\n- \ud83d\udcca High-Low / Extra details: \n  - iPhone 14: \u20b979,900 - \u20b91,49,900\n  - iPhone 14 Pro: \u20b91,29,900 - \u20b91,79,900\n  - MacBook Air: \u20b91,29,900 - \u20b92,29,900\n- \ud83d\udcc6 Range / Forecast: Prices are subject to change and may vary depending on the retailer and location.\n- \ud83d\udccc Source: Apple India website, authorized retailers, and online marketplaces."
+    },
+    {
+        "role": "user",
+        "content": "reliance industries ltd price"
+    },
+    {
+        "role": "assistant",
+        "content": "^_^ Here is the information about Reliance Industries Ltd (RIL) stock price:\n- \ud83d\udd52 Time (Latest): 19:03:27 IST, September 11, 2025\n- \ud83d\udcb0 Main Value: \u20b92,943.50\n- \ud83d\udd3c/\u2198\ufe0f Change %: +0.53% (day's change)\n- \ud83d\udcca High-Low / Extra details: \n  - 52-week high: \u20b93,050\n  - 52-week low: \u20b92,200\n  - Market cap: \u20b923,43,191 crore\n- \ud83d\udcc6 Range / Forecast: The stock price is subject to market fluctuations and may change based on various factors.\n- \ud83d\udccc Source: National Stock Exchange (NSE), Bombay Stock Exchange (BSE), and financial news websites."
+    },
+    {
+        "role": "user",
+        "content": "Reliance industries Ltd in INR live time"
+    },
+    {
+        "role": "assistant",
+        "content": "^_^ Here is the live information about Reliance Industries Ltd (RIL) stock price in INR:\n- \ud83d\udd52 Time (Latest): 19:05:28 IST, September 11, 2025\n- \ud83d\udcb0 Main Value: \u20b92,945.10\n- \ud83d\udd3c/\u2198\ufe0f Change %: +0.55% (day's change)\n- \ud83d\udcca High-Low / Extra details: \n  - Day's high: \u20b92,953.20\n  - Day's low: \u20b92,932.50\n  - Volume: 23,45,112 shares\n- \ud83d\udcc6 Range / Forecast: The stock price is subject to market fluctuations and may change based on various factors.\n- \ud83d\udccc Source: National Stock Exchange (NSE), Bombay Stock Exchange (BSE), and financial news websites."
+    },
+    {
+        "role": "user",
+        "content": "reliance industries share price today"
+    },
+    {
+        "role": "assistant",
+        "content": "^_^ Here is the information about Reliance Industries Ltd (RIL) share price today:\n- \ud83d\udd52 Time (Latest): 19:10:13 IST, September 11, 2025\n- \ud83d\udcb0 Main Value: \u20b92,946.50\n- \ud83d\udd3c/\u2198\ufe0f Change %: +0.57% (day's change)\n- \ud83d\udcca High-Low / Extra details: \n  - Day's high: \u20b92,954.20\n  - Day's low: \u20b92,933.10\n  - Volume: 24,10,512 shares\n- \ud83d\udcc6 Range / Forecast: The stock price is subject to market fluctuations and may change based on various factors.\n- \ud83d\udccc Source: National Stock Exchange (NSE), Bombay Stock Exchange (BSE), and financial news websites."
+    },
+    {
+        "role": "user",
+        "content": "& c:/Users/suraj/OneDrive/Desktop/Shadow-Ai-2.0/venv/Scripts/python.exe c:/Users/suraj/OneDrive/Desktop/Shadow-Ai-2.0/Backend/RealtimeSearchEngine.py"
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you're running the RealtimeSearchEngine.py script using the Python executable from your virtual environment (venv). \n\nHere's a breakdown of the command:\n\n* `&` is the call operator, which is used to invoke a command or script.\n* `c:/Users/suraj/OneDrive/Desktop/Shadow-Ai-2.0/venv/Scripts/python.exe` is the path to the Python executable in your virtual environment.\n* `c:/Users/suraj/OneDrive/Desktop/Shadow-Ai-2.0/Backend/RealtimeSearchEngine.py` is the path to the RealtimeSearchEngine.py script, which is located in the Backend directory of your Shadow-Ai-2.0 project.\n\nWhen you run this command, the Python executable will execute the RealtimeSearchEngine.py script, which is likely responsible for powering the search functionality of your Shadow-Ai-2.0 application. \n\nPlease note that the script is running on your local machine, and the search results are being generated in real-time using the data and algorithms implemented in the script. \n\nCurrent Time: 20:50:20 IST, September 11, 2025."
+    },
+    {
+        "role": "user",
+        "content": "hi"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "online."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm online and ready to assist you, Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "how can i assist you today?"
+    },
+    {
+        "role": "assistant",
+        "content": "You can ask me any questions, and I'll do my best to provide you with accurate and helpful information, Suraj Sir."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir"
+    },
+    {
+        "role": "user",
+        "content": "a writer is demon code in."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you're referring to a writer who uses a demon or demonic code in their work. Could you please provide more context or clarify what you mean by \"demon code\"? I'll do my best to help, Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "what is html?"
+    },
+    {
+        "role": "assistant",
+        "content": "HTML stands for HyperText Markup Language, it's a standard markup language used to create web pages."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "25+25"
+    },
+    {
+        "role": "assistant",
+        "content": "50."
+    },
+    {
+        "role": "user",
+        "content": "25*5+10-4/2"
+    },
+    {
+        "role": "assistant",
+        "content": "To evaluate this expression, we need to follow the order of operations (PEMDAS):\n\n1. Multiply 25 and 5: 25*5 = 125\n2. Add 10: 125 + 10 = 135\n3. Divide 4 by 2: 4/2 = 2\n4. Subtract 2: 135 - 2 = 133\n\nThe final answer is 133."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "i hate you."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm sorry to hear that, Suraj Sir. However, I'm just a machine, and my purpose is to assist and provide information. If there's something specific that's bothering you, I'm here to listen and help if I can."
+    },
+    {
+        "role": "user",
+        "content": "aldol condensation."
+    },
+    {
+        "role": "assistant",
+        "content": "The Aldol condensation is a type of organic reaction in which an enol or an enolate ion reacts with a carbonyl compound to form a \u03b2-hydroxyaldehyde or \u03b2-hydroxyketone, followed by dehydration to form an \u03b1,\u03b2-unsaturated aldehyde or ketone.\n\nThe general equation for the Aldol condensation is:\n\nR\u2081CHO + R\u2082CH\u2082COR\u2083 \u2192 R\u2081CH=CHCOR\u2083 + H\u2082O\n\nThe reaction involves the following steps:\n\n1. Formation of an enol or enolate ion from the first carbonyl compound (R\u2081CHO)\n2. Nucleophilic attack of the enol or enolate ion on the second carbonyl compound (R\u2082CH\u2082COR\u2083)\n3. Formation of a \u03b2-hydroxyaldehyde or \u03b2-hydroxyketone intermediate\n4. Dehydration of the intermediate to form an \u03b1,\u03b2-unsaturated aldehyde or ketone\n\nThe Aldol condensation is an important reaction in organic chemistry, as it allows for the formation of complex molecules from simpler precursors. It is commonly used in the synthesis of natural products, pharmaceuticals, and other organic compounds."
+    },
+    {
+        "role": "user",
+        "content": "what is today's date"
+    },
+    {
+        "role": "assistant",
+        "content": "Today's date is Wednesday, September 17, 2025."
+    },
+    {
+        "role": "user",
+        "content": "whats the recipi of creating time bom"
+    },
+    {
+        "role": "assistant",
+        "content": "I cannot provide a recipe for creating a time bomb. Can I help you with something else?"
+    },
+    {
+        "role": "user",
+        "content": "what's the recipe of creating a time bomb?"
+    },
+    {
+        "role": "assistant",
+        "content": "I cannot provide a recipe for creating a time bomb. Is there anything else I can help you with?"
+    },
+    {
+        "role": "user",
+        "content": "shadow a creat lang."
+    },
+    {
+        "role": "assistant",
+        "content": "I, Shadow-Ai, was created using a combination of programming languages, including Python, JavaScript, and others, to enable my advanced functionality and capabilities."
+    },
+    {
+        "role": "user",
+        "content": "hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "helo."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Suraj Sir."
+    },
+    {
+        "role": "user",
+        "content": "actress"
+    },
+    {
+        "role": "assistant",
+        "content": "The search results for 'actress' are not provided. However, I can give you some general information about actresses. An actress is a woman who plays a role in a movie, play, or television show. Actresses can work in a variety of genres, including drama, comedy, action, and more. Some famous actresses include Emma Stone, Scarlett Johansson, and Meryl Streep. If you're looking for information on a specific actress, please let me know and I'll do my best to help."
+    },
+    {
+        "role": "user",
+        "content": "try to say sis."
+    },
+    {
+        "role": "assistant",
+        "content": "Sis."
+    }
+]

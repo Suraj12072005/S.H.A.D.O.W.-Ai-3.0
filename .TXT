@@ -53,12 +53,93 @@ Frontend/
 
 
 
+app.py ke hai 
+import sys
+import os
+import json
+import psutil
+import datetime
+import asyncio
+import threading
+import time
+from flask import Flask, render_template, request, jsonify, send_from_directory
+from flask_cors import CORS
+from werkzeug.serving import make_server
+from dotenv import load_dotenv
+from bs4 import BeautifulSoup
+# from Backend.RealtimeSearchEngine import RealtimeSearchEngine
+
+import requests
+# ✅ Import backend modules
+from Backend.RealtimeSearchEngine import RealtimeSearchEngine
+from Backend.Chatbot import ChatBot
+from Backend.Model import FirstLayerDMM
+from Backend.Automation import Automation
 
 
+Automation.py
 
+import asyncio
+from AppOpener import close, open as appopen
+from pywhatkit import search, playonyt
+from dotenv import dotenv_values
+from bs4 import BeautifulSoup
+from rich import print
+from groq import Groq
+import webbrowser
+import subprocess
+import requests
+import keyboard
+import os
+import psutil
+import platform
+from ctypes import cast, POINTER
+from comtypes import CLSCTX_ALL
+from pycaw.pycaw import AudioUtilities, IAudioEndpointVolume
 
+ ChatBot.py
+ from groq import Groq  # Groq API
+from json import load, dump
+import datetime
+from dotenv import dotenv_values
+import os
 
+modules.py
+import cohere  # Import the Cohere library for AI services.
+from rich import print  # Import the Rich library to enhance terminal outputs.
+from dotenv import dotenv_values  # Import dotenv to load environment variables from a .env file.
 
+RealtimeSearchEngine.py
+from googlesearch import search
+from groq import Groq
+from json import load, dump
+import datetime
+from dotenv import dotenv_values
+import os
+
+ScreenAwareness.py
+import pygetwindow as gw
+import pyautogui
+import pytesseract
+from PIL import Image
+
+SpeechToText.py
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.chrome.options import Options
+from webdriver_manager.chrome import ChromeDriverManager
+from dotenv import dotenv_values
+import os
+import mtranslate as mt
+
+TextToSpeech.py
+import pygame  # Import pygame library for handling audio playback
+import random  # Import random for generating random choices
+import asyncio  # Import asyncio for asynchronous operations
+import edge_tts  # Import edge_tts for text-to-speech functionality
+import os  # Import os for file path handling
+from dotenv import dotenv_values  # Import dotenv for reading environment variables from a .env file
 
 
 

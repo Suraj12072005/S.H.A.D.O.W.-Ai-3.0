@@ -135,6 +135,18 @@
 
     <!-- Center Panel - Main Interface -->
     <div class="center-panel">
+        <div class="version-select-box">
+            <img src="static/logo.png" alt="Logo" class="version-logo">
+            <select id="aiVersion" onchange="updateVersionText()">
+                <option value="AI 1.0">AI 1.0</option>
+                <option value="AI 2.0">AI 2.0</option>
+                <option value="AI 2.5 Pro">AI 2.5 Pro</option>
+                <option value="AI 3.0 Ultra">AI 3.0 Ultra</option>
+                <option value="AI 3.0 Premium">AI 3.0 Premium</option>
+                <option value="AI 3.0 Flash">AI 3.0 Flash</option>
+            </select>
+        </div>
+
         <!-- Animated Rings -->
         <div class="rings-container">
             <div class="ring ring-1"></div>
