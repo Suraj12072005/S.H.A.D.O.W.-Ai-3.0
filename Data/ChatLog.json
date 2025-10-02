@@ -682,5 +682,37 @@
     {
         "role": "assistant",
         "content": "Sis."
+    },
+    {
+        "role": "user",
+        "content": "4+5=?"
+    },
+    {
+        "role": "assistant",
+        "content": "9."
+    },
+    {
+        "role": "user",
+        "content": "40/5="
+    },
+    {
+        "role": "assistant",
+        "content": "8."
+    },
+    {
+        "role": "user",
+        "content": "44260-37805."
+    },
+    {
+        "role": "assistant",
+        "content": "6445."
+    },
+    {
+        "role": "user",
+        "content": "/5"
+    },
+    {
+        "role": "assistant",
+        "content": "1289."
     }
 ]

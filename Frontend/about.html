@@ -2,43 +2,239 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <title>About - SHADOW AI</title>
-  <link rel="stylesheet" href="static/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - SHADOW AI</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- <link rel="stylesheet" href="css/about.css"/> -->
+    <!-- <link rel="stylesheet" href="css/animations.css">/ -->
+    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
+    <style>
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .about-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .about-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(90deg, #22d3ee, #a020f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .feature-card {
+            background: rgba(10, 14, 20, 0.6);
+            border: 2px solid rgba(34, 211, 238, 0.3);
+            border-radius: 12px;
+            padding: 2.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(34, 211, 238, 0.6);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .mission-section {
+            background: rgba(10, 14, 20, 0.4);
+            border: 2px solid rgba(34, 211, 238, 0.2);
+            border-radius: 12px;
+            padding: 3rem;
+        }
+
+        .mission-section h2 {
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #22d3ee, #a020f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .mission-section p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .mission-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .about-container {
+                padding: 2rem 1rem;
+            }
+
+            .about-title {
+                font-size: 2.5rem;
+            }
+
+            .about-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-section {
+                padding: 2rem;
+            }
+
+            .mission-section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
-  <!-- Top Navbar -->
-  <nav class="top-navbar">
-    <div class="nav-left">
-      <h1 class="nav-title">SHADOW AI</h1>
-    </div>
-    <div class="nav-center">
-      <a href="/" class="nav-link">Home</a>
-      <a href="/about" class="nav-link">About</a>
-      <a href="/versions" class="nav-link">Version</a>
-      <a href="/admin" class="nav-link">Admin Panel</a>
-      <a href="/chat" class="nav-link">Chat</a>
-      <a href="/login" class="nav-link">Login</a>
-    </div>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/shadow-logo.jpg" alt="Shadow AI Logo">
+            <span class="logo-text">SHADOW AI</span>
+        </a>
 
-    <div class="nav-right">
-      <div class="nav-profile">
-        <div class="status-indicator" id="aiStatus"></div>
-      </div>
-    </div>
-  </nav>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="version.html">Version</a></li>
+            <li><a href="ficher.html">Features</a></li>
+            <li><a href="chatbot.html">Chat</a></li>
+            <li><a href="admin.html">Admin </a></li>
+            <li><a href="login.html">Login</a></li>
+            <li>
+                <div class="status-indicator"></div>
+            </li>
+        </ul>
+    </nav>
 
-  <main class="center-panel">
-    <div class="shadow-text">
-      <h1>About SHADOW AI</h1>
-      <p>
-        SHADOW AI 2.0 is a futuristic neural AI assistant designed with
-        advanced quantum processing, real-time system monitoring,
-        and conversational intelligence.
-      </p>
-    </div>
-  </main>
+    <main class="main-content">
+        <div class="about-container">
+            <div class="about-header slide-up">
+                <h1 class="about-title">ABOUT SHADOW AI</h1>
+                <p class="about-subtitle">
+                    Shadow AI represents the cutting edge of artificial intelligence technology,
+                    combining quantum computing, neural networks, and advanced machine learning
+                    to create the most powerful AI assistant ever developed.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card slide-up" style="animation-delay: 0.1s;">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Neural Intelligence</h3>
+                    <p>Advanced AI powered by quantum neural networks and deep learning algorithms.</p>
+                </div>
+
+                <div class="feature-card slide-up" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">💻</div>
+                    <h3>Quantum Processing</h3>
+                    <p>Leveraging quantum computing for unprecedented computational power.</p>
+                </div>
+
+                <div class="feature-card slide-up" style="animation-delay: 0.3s;">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-Time Analysis</h3>
+                    <p>Instant processing and analysis of complex data patterns and behaviors.</p>
+                </div>
+
+                <div class="feature-card slide-up" style="animation-delay: 0.4s;">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Secure Systems</h3>
+                    <p>Military-grade encryption and security protocols protecting your data.</p>
+                </div>
+            </div>
+
+            <div class="mission-section slide-up">
+                <h2>Our Mission</h2>
+                <p>
+                    To revolutionize human-computer interaction through advanced artificial intelligence,
+                    making powerful computational capabilities accessible to everyone while maintaining
+                    the highest standards of security and ethical AI development.
+                </p>
+                <p>
+                    Shadow AI is more than just software—it's a new paradigm in intelligent systems,
+                    designed to augment human capabilities and unlock new possibilities in science,
+                    technology, and everyday life.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/about.js">
+        // About Page Interactions
+        document.addEventListener('DOMContentLoaded', function () {
+            console.log('About page loaded');
+
+            // Intersection Observer for scroll animations
+            const observerOptions = {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all feature cards
+            const cards = document.querySelectorAll('.feature-card');
+            cards.forEach(card => {
+                observer.observe(card);
+            });
+        });
+
+    </script>
 </body>
 
 </html>

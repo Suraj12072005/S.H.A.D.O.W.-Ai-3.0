@@ -1,0 +1,93 @@
+/* Mobile Responsive Styles */
+
+@media (max-width: 1200px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .three-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar .logo-text {
+    font-size: 1.4rem;
+  }
+
+  .navbar .logo img {
+    height: 40px;
+  }
+
+  .main-content {
+    padding: 1rem;
+  }
+
+  .two-col-grid,
+  .three-col-grid,
+  .four-col-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .btn {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 0.5rem;
+  }
+
+  .navbar .logo-text {
+    font-size: 1.2rem;
+  }
+
+  .navbar .logo img {
+    height: 35px;
+  }
+
+  .main-content {
+    padding: 0.5rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+}
+
+/* Tablet Landscape */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 300px 1fr 300px;
+  }
+  
+  .three-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .four-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

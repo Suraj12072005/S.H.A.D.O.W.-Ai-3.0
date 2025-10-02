@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - SHADOW AI</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="stylesheet" href="css/ficher.css"> -->
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .features-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.features-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.features-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    background: linear-gradient(90deg, #22d3ee, #a020f0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.5rem;
+}
+
+.features-subtitle {
+    font-size: 1.3rem;
+    color: var(--text-muted);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.feature-item {
+    background: rgba(10, 14, 20, 0.6);
+    border: 2px solid rgba(34, 211, 238, 0.3);
+    border-radius: 12px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px) scale(1.03);
+    border-color: rgba(34, 211, 238, 0.6);
+}
+
+.feature-icon-box {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(34, 211, 238, 0.2), rgba(160, 32, 240, 0.2));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.feature-item h3 {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.feature-item p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.cta-section {
+    background: rgba(10, 14, 20, 0.4);
+    border: 2px solid rgba(34, 211, 238, 0.2);
+    border-radius: 12px;
+    padding: 3rem;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #22d3ee, #a020f0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1.5rem;
+}
+
+.cta-section p {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    max-width: 800px;
+    margin: 0 auto 2rem;
+}
+
+.badge-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.badge {
+    padding: 0.6rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.badge:nth-child(1) {
+    background: rgba(34, 211, 238, 0.2);
+    border: 2px solid rgba(34, 211, 238, 0.5);
+    color: var(--primary-cyan);
+}
+
+.badge:nth-child(2) {
+    background: rgba(160, 32, 240, 0.2);
+    border: 2px solid rgba(160, 32, 240, 0.5);
+    color: var(--secondary-purple);
+}
+
+.badge:nth-child(3) {
+    background: rgba(74, 222, 128, 0.2);
+    border: 2px solid rgba(74, 222, 128, 0.5);
+    color: #4ade80;
+}
+
+@media (max-width: 1200px) {
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .features-container {
+        padding: 2rem 1rem;
+    }
+
+    .features-title {
+        font-size: 2.5rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .cta-section {
+        padding: 2rem;
+    }
+
+    .cta-section h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .badge-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .badge {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/shadow-logo.jpg" alt="Shadow AI Logo">
+            <span class="logo-text">SHADOW AI</span>
+        </a>
+        
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="version.html">Version</a></li>
+            <li><a href="ficher.html">Features</a></li>
+            <li><a href="chatbot.html">Chat</a></li>
+            <li><a href="admin.html">Admin </a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><div class="status-indicator"></div></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <div class="features-container">
+            <div class="features-header slide-up">
+                <h1 class="features-title">FEATURES</h1>
+                <p class="features-subtitle">
+                    Discover the powerful capabilities that make Shadow AI the most advanced
+                    artificial intelligence system available.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item slide-up" style="animation-delay: 0.1s;">
+                    <div class="feature-icon-box">💬</div>
+                    <h3>Natural Language Processing</h3>
+                    <p>Advanced NLP for human-like conversations and context understanding.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.15s;">
+                    <div class="feature-icon-box">🧠</div>
+                    <h3>Deep Learning</h3>
+                    <p>Multi-layered neural networks for complex pattern recognition.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.2s;">
+                    <div class="feature-icon-box">⚡</div>
+                    <h3>Real-Time Processing</h3>
+                    <p>Lightning-fast response times with quantum acceleration.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.25s;">
+                    <div class="feature-icon-box">🛡️</div>
+                    <h3>Advanced Security</h3>
+                    <p>Military-grade encryption and privacy protection.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.3s;">
+                    <div class="feature-icon-box">💻</div>
+                    <h3>Quantum Computing</h3>
+                    <p>Harness quantum mechanics for exponential computational power.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.35s;">
+                    <div class="feature-icon-box">📊</div>
+                    <h3>Big Data Analysis</h3>
+                    <p>Process and analyze massive datasets in real-time.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.4s;">
+                    <div class="feature-icon-box">🌐</div>
+                    <h3>Neural Networks</h3>
+                    <p>Self-learning systems that improve with every interaction.</p>
+                </div>
+
+                <div class="feature-item slide-up" style="animation-delay: 0.45s;">
+                    <div class="feature-icon-box">✨</div>
+                    <h3>Predictive Analytics</h3>
+                    <p>Forecast trends and outcomes with high accuracy.</p>
+                </div>
+            </div>
+
+            <div class="cta-section slide-up">
+                <h2>Experience the Future</h2>
+                <p>
+                    Shadow AI combines all these features into a seamless, intuitive interface
+                    that's accessible to everyone, from beginners to advanced users.
+                </p>
+                <div class="badge-container">
+                    <span class="badge">AI Powered</span>
+                    <span class="badge">Quantum Ready</span>
+                    <span class="badge">Secure</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/ficher.js">
+        // Features Page Interactions
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('Features page loaded');
+    
+    // Intersection Observer for scroll animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+
+    // Observe all feature items
+    const items = document.querySelectorAll('.feature-item');
+    items.forEach(item => {
+        observer.observe(item);
+    });
+});
+
+    </script>
+</body>
+</html>

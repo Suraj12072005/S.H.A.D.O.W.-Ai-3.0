@@ -1,213 +1,297 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>Neon Login & Signup Form</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SHADOW AI</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .login-container {
+    min-height: calc(100vh - 74px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    position: relative;
+}
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
+.login-container::before {
+    content: '';
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.05), transparent);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.login-container::after {
+    content: '';
+    position: absolute;
+    bottom: 25%;
+    right: 25%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(160, 32, 240, 0.05), transparent);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 480px;
+    background: rgba(10, 14, 20, 0.6);
+    backdrop-filter: blur(20px);
+    border: 2px solid rgba(34, 211, 238, 0.4);
+    border-radius: 12px;
+    padding: 3rem;
+    position: relative;
+    z-index: 10;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.login-header h1 {
+    font-size: 2rem;
+    background: linear-gradient(90deg, #22d3ee, #a020f0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+.login-header p {
+    color: rgba(34, 211, 238, 0.7);
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+}
+
+.form-group {
+    margin-bottom: 1.8rem;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary-cyan);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.6rem;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    opacity: 0.5;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    background: rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(34, 211, 238, 0.3);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.input-wrapper input:focus {
+    outline: none;
+    border-color: var(--primary-cyan);
+}
+
+.input-wrapper input::placeholder {
+    color: rgba(139, 155, 180, 0.5);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.toggle-password:hover {
+    opacity: 1;
+}
+
+.login-form .btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.forgot-link,
+.signup-link {
+    color: rgba(34, 211, 238, 0.7);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-link:hover,
+.signup-link:hover {
+    color: var(--primary-cyan);
+}
+
+.divider {
+    margin: 0 1rem;
+    color: rgba(139, 155, 180, 0.3);
+}
+
+@media (max-width: 768px) {
+    .login-card {
+        padding: 2rem;
     }
 
-    body {
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: #0f0f0f;
+    .login-header h1 {
+        font-size: 1.6rem;
     }
+}
 
-    .container {
-      position: relative;
-      width: 400px;
-      height: 500px;
-      background: rgba(255, 255, 255, 0.05);
-      border-radius: 20px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 0 40px rgba(0, 255, 200, 0.5);
-      overflow: hidden;
-      display: flex;
-      /* Flex to hold login and signup side by side */
-    }
 
-    .form-box {
-      width: 100%;
-      padding: 40px;
-      transition: transform 0.7s ease-in-out;
-      position: relative;
-      background: transparent;
-      color: #fff;
-    }
-
-    .container.sliding #loginBox {
-      transform: translateX(-100%);
-    }
-
-    .container.sliding #signupBox {
-      transform: translateX(-100%);
-    }
-
-    /* Both forms side by side initially */
-    #loginBox, #signupBox {
-      position: absolute;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      left: 0;
-      background: rgba(255, 255, 255, 0.05);
-      backdrop-filter: blur(10px);
-      border-radius: 20px;
-      box-shadow: 0 0 40px rgba(0, 255, 200, 0.5);
-      transition: transform 0.7s ease-in-out;
-    }
-
-    #signupBox {
-      transform: translateX(100%);
-    }
-
-    h2 {
-      font-size: 28px;
-      color: #0ff;
-      text-align: center;
-      margin-bottom: 20px;
-      text-shadow: 0 0 10px #0ff;
-    }
-
-    .input-box {
-      margin: 20px 0;
-      position: relative;
-    }
-
-    .input-box input {
-      width: 100%;
-      padding: 10px 0;
-      border: none;
-      border-bottom: 2px solid #0ff;
-      background: transparent;
-      outline: none;
-      color: #fff;
-      font-size: 16px;
-    }
-
-    .input-box label {
-      position: absolute;
-      left: 0;
-      top: 10px;
-      color: #aaa;
-      pointer-events: none;
-      transition: 0.3s ease all;
-      font-size: 16px;
-    }
-
-    .input-box input:focus ~ label,
-    .input-box input:not(:placeholder-shown) ~ label {
-      top: -12px;
-      font-size: 12px;
-      color: #0ff;
-      text-shadow: 0 0 8px #0ff;
-    }
-
-    .btn {
-      width: 100%;
-      padding: 12px;
-      border: none;
-      background: #0ff;
-      color: #000;
-      font-size: 18px;
-      font-weight: bold;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: 0.3s ease all;
-      box-shadow: 0 0 8px #0ff;
-    }
-
-    .btn:hover {
-      background: #00ffaa;
-      box-shadow: 0 0 20px #0ff, 0 0 40px #00ffaa;
-    }
-
-    .switch {
-      text-align: center;
-      margin-top: 20px;
-      color: #fff;
-      cursor: pointer;
-      text-shadow: 0 0 10px #0ff;
-      font-weight: 600;
-      user-select: none;
-      transition: color 0.3s ease;
-    }
-
-    .switch:hover {
-      color: #00ffaa;
-    }
-
-    .error {
-      color: #ff4444;
-      text-align: center;
-      margin-top: 10px;
-      font-weight: 600;
-      text-shadow: 0 0 5px #ff4444;
-    }
-  </style>
+    </style>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-  <div class="container" id="container">
-    <!-- Login Form -->
-    <div class="form-box" id="loginBox">
-      <h2>Login</h2>
-      <form action="/login" method="POST">
-        <div class="input-box">
-          <input type="email" name="email" required placeholder=" " />
-          <label>Email</label>
-        </div>
-        <div class="input-box">
-          <input type="password" name="password" required placeholder=" " />
-          <label>Password</label>
-        </div>
-        <button type="submit" class="btn">Login</button>
-      </form>
-      <div class="switch" onclick="showSignup()">New here? Signup</div>
-      <!-- Assuming server-side message rendering -->
-     
-    </div>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/shadow-logo.jpg" alt="Shadow AI Logo">
+            <span class="logo-text">SHADOW AI</span>
+        </a>
+        
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="version.html">Version</a></li>
+            <li><a href="ficher.html">Features</a></li>
+            <li><a href="chatbot.html">Chat</a></li>
+            <li><a href="admin.html">Admin </a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><div class="status-indicator"></div></li>
+        </ul>
+    </nav>
 
-    <!-- Signup Form -->
-    <div class="form-box" id="signupBox">
-      <h2>Signup</h2>
-      <form action="/signup" method="POST">
-        <div class="input-box">
-          <input type="email" name="email" required placeholder=" " />
-          <label>Email</label>
-        </div>
-        <div class="input-box">
-          <input type="password" name="password" required placeholder=" " />
-          <label>Password</label>
-        </div>
-        <button type="submit" class="btn">Signup</button>
-      </form>
-      <div class="switch" onclick="showLogin()">Already have an account? Login</div>
-    </div>
-  </div>
+    <main class="main-content">
+        <div class="login-container">
+            <div class="login-card slide-up">
+                <div class="login-header">
+                    <h1>SHADOW AI SYSTEM LOGIN</h1>
+                    <p>Secure Neural Interface Access</p>
+                </div>
 
-  <script>
-    const container = document.getElementById('container');
-    const loginBox = document.getElementById('loginBox');
-    const signupBox = document.getElementById('signupBox');
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="username">USERNAME</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">👤</span>
+                            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                        </div>
+                    </div>
 
-    function showSignup() {
-      loginBox.style.transform = "translateX(-100%)";
-      signupBox.style.transform = "translateX(0)";
+                    <div class="form-group">
+                        <label for="password">PASSWORD</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-password" id="togglePassword">👁️</button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        SIGN IN →
+                    </button>
+
+                    <div class="form-footer">
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+                        <span class="divider">|</span>
+                        <a href="signup.html" class="signup-link">Create Account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/login.js">
+        // Login Form Validation and Handling
+document.addEventListener('DOMContentLoaded', function() {
+    const loginForm = document.getElementById('loginForm');
+    const togglePassword = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+
+    // Toggle password visibility
+    if (togglePassword && passwordInput) {
+        togglePassword.addEventListener('click', function() {
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                togglePassword.textContent = '👁️‍🗨️';
+            } else {
+                passwordInput.type = 'password';
+                togglePassword.textContent = '👁️';
+            }
+        });
     }
 
-    function showLogin() {
-      loginBox.style.transform = "translateX(0)";
-      signupBox.style.transform = "translateX(100%)";
+    // Handle form submission
+    if (loginForm) {
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            // Basic validation
+            if (!username || !password) {
+                alert('Please fill in all fields');
+                return;
+            }
+
+            // Simulate login process
+            console.log('Login attempt:', { username, password: '***' });
+            alert(`Welcome back, ${username}! Accessing Shadow AI Neural Interface...`);
+            
+            // In a real application, you would send this data to a server
+            // window.location.href = 'index.html';
+        });
     }
-  </script>
+});
+
+    </script>
 </body>
 </html>

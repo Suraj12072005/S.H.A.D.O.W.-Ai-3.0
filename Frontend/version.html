@@ -2,222 +2,192 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SHADOW AI Versions</title>
-  <link rel="stylesheet" href="static/style.css">
-  <style>
-    /* General Reset */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Versions - SHADOW AI</title>
 
-    body {
-      font-family: "Poppins", sans-serif;
-      background: #0a0a0a;
-      color: white;
-      overflow-x: hidden;
-    }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 
-    /* Section */
-    .versions {
-      padding: 60px 20px;
-      margin-top: 5%;
-      text-align: center;
-    }
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="stylesheet" href="css/version.css"> -->
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .version-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
 
-    .section-title {
-      font-size: 32px;
-      font-weight: bold;
-      margin-bottom: 40px;
-      color: #b600ff;
-    }
+        .version-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            text-align: center;
+            background: linear-gradient(90deg, #22d3ee, #a020f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 4rem;
+        }
 
-    /* Cards */
-    .cards-container {
-      display: grid;
-      gap: 20px;
-      justify-content: center;
-    }
+        .version-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+        }
 
-    .card {
-      background: #151515;
-      border-radius: 16px;
-      padding: 30px 20px;
-      text-align: center;
-      transition: transform 0.4s ease, box-shadow 0.4s ease;
-      opacity: 0;
-      transform: translateY(50px);
-    }
+        .version-card {
+            background: rgba(10, 14, 20, 0.6);
+            border: 2px solid rgba(34, 211, 238, 0.3);
+            border-radius: 12px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
 
-    .card.show {
-      opacity: 1;
-      transform: translateY(0);
-      transition: all 0.6s ease-out;
-    }
+        .version-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: rgba(34, 211, 238, 0.6);
+        }
 
-    .card:hover {
-      transform: scale(1.05);
-      box-shadow: 0 0 30px #bc13fe66;
-    }
+        .version-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+        }
 
-    .card-icon {
-      font-size: 40px;
-      margin-bottom: 15px;
-      background: linear-gradient(90deg, #00f0ff, #bc13fe);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
+        .version-card h2 {
+            font-size: 1.8rem;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
 
-    .card h2 {
-      margin: 10px 0;
-    }
+        .version-subtitle {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
 
-    .features {
-      text-align: left;
-      margin: 20px 0;
-      list-style: none;
-    }
+        .feature-list {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 2rem;
+        }
 
-    .features li {
-      margin-bottom: 8px;
-      position: relative;
-      padding-left: 20px;
-    }
+        .feature-list li {
+            color: var(--text-primary);
+            padding: 0.6rem 0;
+            font-size: 1rem;
+        }
 
-    .features li::before {
-      content: "✔";
-      position: absolute;
-      left: 0;
-      color: #00f0ff;
-    }
+        .version-card .btn {
+            width: 100%;
+        }
 
-    .card .btn {
-      display: inline-block;
-      margin-top: 15px;
-      padding: 10px 20px;
-      border-radius: 10px;
-      border: none;
-      cursor: pointer;
-      font-weight: bold;
-      color: white;
-      background: linear-gradient(90deg, #00f0ff, #bc13fe);
-      transition: 0.3s;
-    }
+        @media (max-width: 1024px) {
+            .version-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
 
-    .card .btn:hover {
-      opacity: 0.85;
-    }
+        @media (max-width: 768px) {
+            .version-container {
+                padding: 2rem 1rem;
+            }
 
-    /* Responsive Grid */
-    @media (min-width: 1025px) {
-      .cards-container {
-        grid-template-columns: repeat(3, 1fr);
-        max-width: 1200px;
-        margin: auto;
-      }
-    }
+            .version-title {
+                font-size: 2.5rem;
+            }
 
-    @media (min-width: 768px) and (max-width: 1024px) {
-      .cards-container {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+            .version-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 
-    @media (max-width: 767px) {
-      .cards-container {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
 </head>
 
 <body>
-  <!-- Navbar -->
-  <nav class="top-navbar">
-    <div class="nav-left">
-      <h1 class="nav-title">SHADOW AI</h1>
-    </div>
-    <div class="nav-center">
-      <a href="/" class="nav-link">Home</a>
-      <a href="/about" class="nav-link">About</a>
-      <a href="/versions" class="nav-link">Version</a>
-      <a href="/admin" class="nav-link">Admin Panel</a>
-      <a href="/chat" class="nav-link">Chat</a>
-      <a href="/login" class="nav-link">Login</a>
-    </div>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/shadow-logo.jpg" alt="Shadow AI Logo">
+            <span class="logo-text">SHADOW AI</span>
+        </a>
 
-    <div class="nav-right">
-      <div class="nav-profile">
-        <div class="status-indicator" id="aiStatus"></div>
-      </div>
-    </div>
-  </nav>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
 
-  <!-- Versions Section -->
-  <section class="versions">
-    <h1 class="section-title">SHADOW AI Versions</h1>
-    <div class="cards-container">
-      <!-- Card 1 -->
-      <div class="card">
-        <div class="card-icon">🤖</div>
-        <h2>SHADOW AI 1.0</h2>
-        <p>Basic Assistant</p>
-        <ul class="features">
-          <li>Voice Recognition</li>
-          <li>Basic Commands</li>
-          <li>Text Processing</li>
-          <li>Simple Automation</li>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="version.html">Version</a></li>
+            <li><a href="ficher.html">Features</a></li>
+            <li><a href="chatbot.html">Chat</a></li>
+            <li><a href="admin.html">Admin </a></li>
+            <li><a href="login.html">Login</a></li>
+            <li>
+                <div class="status-indicator"></div>
+            </li>
         </ul>
-        <button class="btn">Download v1.0</button>
-      </div>
+    </nav>
 
-      <!-- Card 2 -->
-      <div class="card">
-        <div class="card-icon">📱</div>
-        <h2>SHADOW AI 2.0</h2>
-        <p>Advanced PC + Mobile Control</p>
-        <ul class="features">
-          <li>Advanced AI Processing</li>
-          <li>Cross-Platform Control</li>
-          <li>Gesture Recognition</li>
-          <li>Smart Home Integration</li>
-        </ul>
-        <button class="btn">Download v2.0</button>
-      </div>
+    <main class="main-content">
+        <div class="version-container">
+            <h1 class="version-title slide-up">SHADOW AI VERSIONS</h1>
 
-      <!-- Card 3 -->
-      <div class="card">
-        <div class="card-icon">🔮</div>
-        <h2>SHADOW AI 3.0</h2>
-        <p>Quantum Intelligence</p>
-        <ul class="features">
-          <li>Quantum Computing</li>
-          <li>Neural Network Learning</li>
-          <li>Predictive Analytics</li>
-          <li>Holographic Interface</li>
-        </ul>
-        <button class="btn">Coming Soon</button>
-      </div>
-    </div>
-  </section>
+            <div class="version-grid">
+                <div class="version-card slide-up" style="animation-delay: 0.1s;">
+                    <div class="version-icon">🤖</div>
+                    <h2>SHADOW AI 1.0</h2>
+                    <p class="version-subtitle">Basic Assistant</p>
 
-  <!-- JS for Scroll Animation -->
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("show");
-        }
-      });
-    }, { threshold: 0.2 });
+                    <ul class="feature-list">
+                        <li>✓ Voice Recognition</li>
+                        <li>✓ Basic Commands</li>
+                        <li>✓ Text Processing</li>
+                        <li>✓ Simple Automation</li>
+                    </ul>
 
-    document.querySelectorAll(".card").forEach((card) => {
-      observer.observe(card);
-    });
-  </script>
+                    <button class="btn btn-primary" onclick="downloadVersion('1.0')">Download v1.0</button>
+                </div>
+
+                <div class="version-card slide-up" style="animation-delay: 0.2s;">
+                    <div class="version-icon">📱</div>
+                    <h2>SHADOW AI 2.0</h2>
+                    <p class="version-subtitle">Advanced PC + Mobile Control</p>
+
+                    <ul class="feature-list">
+                        <li>✓ Advanced AI Processing</li>
+                        <li>✓ Cross-Platform Control</li>
+                        <li>✓ Gesture Recognition</li>
+                        <li>✓ Smart Home Integration</li>
+                    </ul>
+
+                    <button class="btn btn-primary" onclick="downloadVersion('2.0')">Download v2.0</button>
+                </div>
+
+                <div class="version-card slide-up" style="animation-delay: 0.3s;">
+                    <div class="version-icon">🔮</div>
+                    <h2>SHADOW AI 3.0</h2>
+                    <p class="version-subtitle">Quantum Intelligence</p>
+
+                    <ul class="feature-list">
+                        <li>✓ Quantum Computing</li>
+                        <li>✓ Neural Network Learning</li>
+                        <li>✓ Predictive Analytics</li>
+                        <li>✓ Holographic Interface</li>
+                    </ul>
+
+                    <button class="btn" onclick="comingSoon()">Coming Soon</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/version.js"></script>
 </body>
 
 </html>
